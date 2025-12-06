@@ -1,0 +1,24 @@
+# Ignore python cache
+__pycache__/
+*.py[cod]
+
+# Ignore datasets (Too large for Git)
+*.wav
+*.flac
+*.mp3
+/data/
+/datasets/
+
+# Ignore experiment outputs (images/models)
+experiments/
+*.png
+*.jpg
+*.pth
+*.pt
+
+# Ignore IDE settings
+.vscode/
+.idea/
+
+# Ignore Kaggle/Colab specific
+.ipynb_checkpoints/
